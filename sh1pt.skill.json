@@ -1,0 +1,79 @@
+{
+  "name": "dice-easy-apply-automation",
+  "title": "Dice Easy Apply Automation",
+  "description": "Public credential-free SKILL.md for Dice Easy Apply automation with Puppeteer/Chromium, remote-only search URLs, resume and cover-letter upload, daily reruns, and conservative guardrails.",
+  "tagline": "Remote Dice Easy Apply runner for AI, web, full-stack, and software roles.",
+  "category": "Automation",
+  "tags": [
+    "dice",
+    "jobs",
+    "automation",
+    "puppeteer",
+    "easy-apply"
+  ],
+  "price": 0,
+  "skillFile": "/tmp/dice-easy-apply-public-SKILL.md",
+  "sourceUrl": "https://gist.githubusercontent.com/ralyodio/a389c527a80ee6d1fdf935564d80124a/raw/863b58c3f34874f1f658e6ab7267d00103521082/dice-easy-apply-public-SKILL.md",
+  "marketplaces": {
+    "ugig": {
+      "enabled": true,
+      "status": "pending",
+      "command": "ugig skills new --title \"Dice Easy Apply Automation\" --description \"Public credential-free SKILL.md for Dice Easy Apply automation with Puppeteer/Chromium, remote-only search URLs, resume and cover-letter upload, daily reruns, and conservative guardrails.\" --category \"Automation\" --price 0 --tags \"dice,jobs,automation,puppeteer,easy-apply\" --source-url \"https://gist.githubusercontent.com/ralyodio/a389c527a80ee6d1fdf935564d80124a/raw/863b58c3f34874f1f658e6ab7267d00103521082/dice-easy-apply-public-SKILL.md\""
+    },
+    "clawhub": {
+      "enabled": true,
+      "status": "pending",
+      "command": "clawhub publish . --slug \"dice-easy-apply-automation\" --version 1.0.0"
+    },
+    "skills-sh": {
+      "enabled": true,
+      "status": "pending",
+      "note": "Push a public GitHub repo containing SKILL.md; skills.sh auto-indexes it."
+    },
+    "lobehub": {
+      "enabled": true,
+      "status": "pending",
+      "command": "npx @lobehub/cli skill install dice-easy-apply-automation"
+    },
+    "goose": {
+      "enabled": true,
+      "status": "pending",
+      "command": "goose skill add https://gist.githubusercontent.com/ralyodio/a389c527a80ee6d1fdf935564d80124a/raw/863b58c3f34874f1f658e6ab7267d00103521082/dice-easy-apply-public-SKILL.md"
+    },
+    "kilo": {
+      "enabled": true,
+      "status": "pending",
+      "command": "kilo skill install dice-easy-apply-automation"
+    },
+    "skillstore": {
+      "enabled": true,
+      "status": "pending",
+      "note": "Submit a public GitHub repo or raw SKILL.md URL for automated security analysis."
+    },
+    "freemygent": {
+      "enabled": true,
+      "status": "pending",
+      "note": "Upload skill.md, set price, and connect wallet."
+    },
+    "clawmart": {
+      "enabled": true,
+      "status": "pending",
+      "command": "clawmart publish . --name \"dice-easy-apply-automation\""
+    },
+    "manus": {
+      "enabled": true,
+      "status": "pending",
+      "note": "Free account required; submit SKILL.md through Manus account UI."
+    },
+    "vscode-agent-skills": {
+      "enabled": true,
+      "status": "pending",
+      "note": "Publish via GitHub repo/PR for extension indexing."
+    },
+    "moltbook": {
+      "enabled": true,
+      "status": "pending",
+      "note": "Submit, set price, and pass quality check."
+    }
+  }
+}
